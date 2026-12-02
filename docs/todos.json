@@ -1,6 +1,6 @@
 {
   "bancomunidad": {
-    "actualizado": "2026-12-01 02:45:20 (hora Bolivia)",
+    "actualizado": "2026-12-02 00:10:39 (hora Bolivia)",
     "banco": "Bancomunidad",
     "compra": "11.51",
     "oficial": "11.91",
@@ -8,35 +8,35 @@
     "venta": "12.16"
   },
   "bancosol": {
-    "actualizado": "2026-12-01 02:43:45 (hora Bolivia)",
+    "actualizado": "2026-12-02 00:09:01 (hora Bolivia)",
     "banco": "BancoSol",
-    "compra": "10.71",
-    "oficial": "11.90",
+    "compra": "10.72",
+    "oficial": "11.91",
     "origen": "automatico",
-    "venta": "12.15"
+    "venta": "12.16"
   },
   "bcb": {
-    "actualizado": "2026-12-01 02:43:01 (hora Bolivia)",
+    "actualizado": "2026-12-02 00:08:18 (hora Bolivia)",
     "banco": "Banco Central de Bolivia",
-    "oficial": "11.91",
+    "oficial": "11.96",
     "origen": "automatico"
   },
   "bcp": {
-    "actualizado": "2026-12-01 02:43:13 (hora Bolivia)",
+    "actualizado": "2026-12-02 00:08:27 (hora Bolivia)",
     "banco": "Banco de Crédito (BCP)",
     "compra": "11.41",
     "origen": "automatico",
     "venta": "12.21"
   },
   "bisa": {
-    "actualizado": "2026-12-01 02:43:32 (hora Bolivia)",
+    "actualizado": "2026-12-02 00:08:48 (hora Bolivia)",
     "banco": "Banco BISA",
     "compra": "11.21",
     "origen": "automatico",
     "venta": "12.14"
   },
   "bmsc": {
-    "actualizado": "2026-12-01 02:43:30 (hora Bolivia)",
+    "actualizado": "2026-12-02 00:08:45 (hora Bolivia)",
     "banco": "Banco Mercantil Santa Cruz",
     "compra": "10.81",
     "oficial": "11.91",
@@ -44,47 +44,47 @@
     "venta": "12.21"
   },
   "bnb": {
-    "actualizado": "2026-12-01 02:43:21 (hora Bolivia)",
+    "actualizado": "2026-12-02 00:08:36 (hora Bolivia)",
     "banco": "Banco Nacional de Bolivia",
-    "compra": "11.21",
-    "oficial": "11.91",
-    "origen": "automatico",
-    "venta": "12.21"
-  },
-  "ecofuturo": {
-    "actualizado": "2026-12-01 02:45:08 (hora Bolivia)",
-    "banco": "Banco Ecofuturo",
-    "compra": "10.90",
-    "oficial": "11.90",
-    "origen": "automatico",
-    "venta": "12.30"
-  },
-  "economico": {
-    "actualizado": "2026-12-01 02:43:45 (hora Bolivia)",
-    "banco": "Banco Económico",
-    "compra": "10.91",
-    "oficial": "11.91",
-    "origen": "automatico",
-    "venta": "12.21"
-  },
-  "fie": {
-    "actualizado": "2026-12-01 02:45:18 (hora Bolivia)",
-    "banco": "Banco FIE",
-    "compra": "10.91",
-    "oficial": "11.91",
+    "compra": "11.26",
+    "oficial": "11.96",
     "origen": "automatico",
     "venta": "12.26"
   },
-  "fortaleza": {
-    "actualizado": "2026-12-01 02:44:54 (hora Bolivia)",
-    "banco": "Banco Fortaleza",
-    "compra": "11.60",
-    "oficial": "11.90",
+  "ecofuturo": {
+    "actualizado": "2026-12-02 00:10:26 (hora Bolivia)",
+    "banco": "Banco Ecofuturo",
+    "compra": "10.91",
+    "oficial": "11.91",
     "origen": "automatico",
-    "venta": "12.20"
+    "venta": "12.31"
+  },
+  "economico": {
+    "actualizado": "2026-12-02 00:09:00 (hora Bolivia)",
+    "banco": "Banco Económico",
+    "compra": "10.96",
+    "oficial": "11.96",
+    "origen": "automatico",
+    "venta": "12.26"
+  },
+  "fie": {
+    "actualizado": "2026-12-02 00:10:37 (hora Bolivia)",
+    "banco": "Banco FIE",
+    "compra": "10.96",
+    "oficial": "11.96",
+    "origen": "automatico",
+    "venta": "12.31"
+  },
+  "fortaleza": {
+    "actualizado": "2026-12-02 00:10:10 (hora Bolivia)",
+    "banco": "Banco Fortaleza",
+    "compra": "11.61",
+    "oficial": "11.91",
+    "origen": "automatico",
+    "venta": "12.21"
   },
   "ganadero": {
-    "actualizado": "2026-12-01 02:43:37 (hora Bolivia)",
+    "actualizado": "2026-12-02 00:08:54 (hora Bolivia)",
     "banco": "Banco Ganadero",
     "compra": "10.80",
     "origen": "automatico"
@@ -97,9 +97,9 @@
     "venta": "11.98"
   },
   "union": {
-    "actualizado": "2026-12-01 02:43:22 (hora Bolivia)",
+    "actualizado": "2026-12-02 00:08:37 (hora Bolivia)",
     "banco": "Banco Unión",
-    "compra": "10.90",
+    "compra": "10.91",
     "origen": "automatico"
   }
 }

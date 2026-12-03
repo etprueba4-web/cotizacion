@@ -1,6 +1,6 @@
 banco=Banco Mercantil Santa Cruz
-compra=10.81
-venta=12.21
-oficial=11.91
-actualizado=2026-12-02 00:08:45 (hora Bolivia)
+compra=10.86
+venta=12.26
+oficial=11.96
+actualizado=2026-12-03 00:10:42 (hora Bolivia)
 origen=automatico

@@ -1,90 +1,90 @@
 {
   "bancomunidad": {
-    "actualizado": "2026-12-02 00:10:39 (hora Bolivia)",
+    "actualizado": "2026-12-03 00:12:39 (hora Bolivia)",
     "banco": "Bancomunidad",
-    "compra": "11.51",
-    "oficial": "11.91",
+    "compra": "11.56",
+    "oficial": "11.96",
     "origen": "automatico",
-    "venta": "12.16"
+    "venta": "12.21"
   },
   "bancosol": {
-    "actualizado": "2026-12-02 00:09:01 (hora Bolivia)",
+    "actualizado": "2026-12-03 00:10:56 (hora Bolivia)",
     "banco": "BancoSol",
-    "compra": "10.72",
-    "oficial": "11.91",
+    "compra": "10.76",
+    "oficial": "11.96",
     "origen": "automatico",
-    "venta": "12.16"
+    "venta": "12.21"
   },
   "bcb": {
-    "actualizado": "2026-12-02 00:08:18 (hora Bolivia)",
+    "actualizado": "2026-12-03 00:10:16 (hora Bolivia)",
     "banco": "Banco Central de Bolivia",
-    "oficial": "11.96",
+    "oficial": "12.03",
     "origen": "automatico"
   },
   "bcp": {
-    "actualizado": "2026-12-02 00:08:27 (hora Bolivia)",
+    "actualizado": "2026-12-03 00:10:25 (hora Bolivia)",
     "banco": "Banco de Crédito (BCP)",
-    "compra": "11.41",
+    "compra": "11.46",
     "origen": "automatico",
-    "venta": "12.21"
+    "venta": "12.26"
   },
   "bisa": {
-    "actualizado": "2026-12-02 00:08:48 (hora Bolivia)",
+    "actualizado": "2026-12-03 00:10:44 (hora Bolivia)",
     "banco": "Banco BISA",
-    "compra": "11.21",
+    "compra": "11.26",
     "origen": "automatico",
-    "venta": "12.14"
+    "venta": "12.19"
   },
   "bmsc": {
-    "actualizado": "2026-12-02 00:08:45 (hora Bolivia)",
+    "actualizado": "2026-12-03 00:10:42 (hora Bolivia)",
     "banco": "Banco Mercantil Santa Cruz",
-    "compra": "10.81",
-    "oficial": "11.91",
+    "compra": "10.86",
+    "oficial": "11.96",
     "origen": "automatico",
-    "venta": "12.21"
+    "venta": "12.26"
   },
   "bnb": {
-    "actualizado": "2026-12-02 00:08:36 (hora Bolivia)",
+    "actualizado": "2026-12-03 00:10:34 (hora Bolivia)",
     "banco": "Banco Nacional de Bolivia",
-    "compra": "11.26",
-    "oficial": "11.96",
+    "compra": "11.33",
+    "oficial": "12.03",
     "origen": "automatico",
-    "venta": "12.26"
+    "venta": "12.33"
   },
   "ecofuturo": {
-    "actualizado": "2026-12-02 00:10:26 (hora Bolivia)",
+    "actualizado": "2026-12-03 00:12:26 (hora Bolivia)",
     "banco": "Banco Ecofuturo",
-    "compra": "10.91",
-    "oficial": "11.91",
+    "compra": "10.96",
+    "oficial": "11.96",
     "origen": "automatico",
-    "venta": "12.31"
+    "venta": "12.36"
   },
   "economico": {
-    "actualizado": "2026-12-02 00:09:00 (hora Bolivia)",
+    "actualizado": "2026-12-03 00:10:55 (hora Bolivia)",
     "banco": "Banco Económico",
-    "compra": "10.96",
+    "compra": "11.03",
+    "oficial": "12.03",
+    "origen": "automatico",
+    "venta": "12.33"
+  },
+  "fie": {
+    "actualizado": "2026-12-03 00:12:36 (hora Bolivia)",
+    "banco": "Banco FIE",
+    "compra": "11.03",
+    "oficial": "12.03",
+    "origen": "automatico",
+    "venta": "12.38"
+  },
+  "fortaleza": {
+    "actualizado": "2026-12-03 00:12:05 (hora Bolivia)",
+    "banco": "Banco Fortaleza",
+    "compra": "11.66",
     "oficial": "11.96",
     "origen": "automatico",
     "venta": "12.26"
   },
-  "fie": {
-    "actualizado": "2026-12-02 00:10:37 (hora Bolivia)",
-    "banco": "Banco FIE",
-    "compra": "10.96",
-    "oficial": "11.96",
-    "origen": "automatico",
-    "venta": "12.31"
-  },
-  "fortaleza": {
-    "actualizado": "2026-12-02 00:10:10 (hora Bolivia)",
-    "banco": "Banco Fortaleza",
-    "compra": "11.61",
-    "oficial": "11.91",
-    "origen": "automatico",
-    "venta": "12.21"
-  },
   "ganadero": {
-    "actualizado": "2026-12-02 00:08:54 (hora Bolivia)",
+    "actualizado": "2026-12-03 00:10:49 (hora Bolivia)",
     "banco": "Banco Ganadero",
     "compra": "10.80",
     "origen": "automatico"
@@ -97,9 +97,9 @@
     "venta": "11.98"
   },
   "union": {
-    "actualizado": "2026-12-02 00:08:37 (hora Bolivia)",
+    "actualizado": "2026-12-03 00:10:35 (hora Bolivia)",
     "banco": "Banco Unión",
-    "compra": "10.91",
+    "compra": "10.96",
     "origen": "automatico"
   }
 }

@@ -1,4 +1,4 @@
 banco=Banco Central de Bolivia
-oficial=11.96
-actualizado=2026-12-02 00:08:18 (hora Bolivia)
+oficial=12.03
+actualizado=2026-12-03 00:10:16 (hora Bolivia)
 origen=automatico

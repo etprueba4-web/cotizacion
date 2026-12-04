@@ -254,3 +254,4 @@
 {"banco_id": "bcb", "banco": "Banco Central de Bolivia", "consultado": "2026-12-01T02:43:01-04:00", "origen": "automatico", "compra": null, "venta": null, "oficial": "11.91"}
 {"banco_id": "bcb", "banco": "Banco Central de Bolivia", "consultado": "2026-12-02T00:08:18-04:00", "origen": "automatico", "compra": null, "venta": null, "oficial": "11.96"}
 {"banco_id": "bcb", "banco": "Banco Central de Bolivia", "consultado": "2026-12-03T00:10:16-04:00", "origen": "automatico", "compra": null, "venta": null, "oficial": "12.03"}
+{"banco_id": "bcb", "banco": "Banco Central de Bolivia", "consultado": "2026-12-04T01:29:02-04:00", "origen": "automatico", "compra": null, "venta": null, "oficial": "12.07"}

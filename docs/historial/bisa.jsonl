@@ -252,3 +252,4 @@
 {"banco_id": "bisa", "banco": "Banco BISA", "consultado": "2026-12-02T00:08:48-04:00", "origen": "automatico", "compra": "11.21", "venta": "12.14", "oficial": null}
 {"banco_id": "bisa", "banco": "Banco BISA", "consultado": "2026-12-03T00:10:44-04:00", "origen": "automatico", "compra": "11.26", "venta": "12.19", "oficial": null}
 {"banco_id": "bisa", "banco": "Banco BISA", "consultado": "2026-12-04T01:29:31-04:00", "origen": "automatico", "compra": "11.37", "venta": "12.30", "oficial": null}
+{"banco_id": "bisa", "banco": "Banco BISA", "consultado": "2026-12-04T10:05:22-04:00", "origen": "automatico", "compra": "11.37", "venta": "12.30", "oficial": null}

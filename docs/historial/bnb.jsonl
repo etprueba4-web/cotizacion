@@ -255,3 +255,4 @@
 {"banco_id": "bnb", "banco": "Banco Nacional de Bolivia", "consultado": "2026-12-03T00:10:34-04:00", "origen": "automatico", "compra": "11.33", "venta": "12.33", "oficial": "12.03"}
 {"banco_id": "bnb", "banco": "Banco Nacional de Bolivia", "consultado": "2026-12-05T09:04:44-04:00", "origen": "automatico", "compra": "11.39", "venta": "12.39", "oficial": "12.09"}
 {"banco_id": "bnb", "banco": "Banco Nacional de Bolivia", "consultado": "2026-12-05T17:25:51-04:00", "origen": "automatico", "compra": "11.39", "venta": "12.39", "oficial": "12.09"}
+{"banco_id": "bnb", "banco": "Banco Nacional de Bolivia", "consultado": "2026-12-05T22:37:22-04:00", "origen": "automatico", "compra": "11.39", "venta": "12.39", "oficial": "12.09"}

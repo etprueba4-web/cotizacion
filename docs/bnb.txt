@@ -2,5 +2,5 @@ banco=Banco Nacional de Bolivia
 compra=11.03
 venta=12.13
 oficial=11.83
-actualizado=2026-12-16 10:04:02 (hora Bolivia)
+actualizado=2026-12-16 18:18:14 (hora Bolivia)
 origen=automatico

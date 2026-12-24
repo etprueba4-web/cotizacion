@@ -311,3 +311,4 @@
 {"banco_id": "economico", "banco": "Banco Económico", "consultado": "2026-12-23T12:23:59-04:00", "origen": "automatico", "compra": "10.67", "venta": "11.97", "oficial": "11.67"}
 {"banco_id": "economico", "banco": "Banco Económico", "consultado": "2026-12-23T17:28:09-04:00", "origen": "automatico", "compra": "10.67", "venta": "11.97", "oficial": "11.67"}
 {"banco_id": "economico", "banco": "Banco Económico", "consultado": "2026-12-23T21:46:51-04:00", "origen": "automatico", "compra": "10.67", "venta": "11.97", "oficial": "11.67"}
+{"banco_id": "economico", "banco": "Banco Económico", "consultado": "2026-12-24T04:30:18-04:00", "origen": "automatico", "compra": "10.68", "venta": "11.98", "oficial": "11.68"}

@@ -2,5 +2,5 @@ banco=Bancomunidad
 compra=11.28
 venta=11.93
 oficial=11.68
-actualizado=2026-12-24 11:57:00 (hora Bolivia)
+actualizado=2026-12-24 17:11:47 (hora Bolivia)
 origen=automatico

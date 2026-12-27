@@ -1,4 +1,4 @@
 banco=Banco Unión
 compra=10.68
-actualizado=2026-12-26 19:28:59 (hora Bolivia)
+actualizado=2026-12-26 22:47:44 (hora Bolivia)
 origen=automatico

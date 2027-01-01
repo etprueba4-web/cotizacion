@@ -295,3 +295,4 @@
 {"banco_id": "bmsc", "banco": "Banco Mercantil Santa Cruz", "consultado": "2026-12-31T19:17:36-04:00", "origen": "automatico", "compra": "10.85", "venta": "12.16", "oficial": "11.86"}
 {"banco_id": "bmsc", "banco": "Banco Mercantil Santa Cruz", "consultado": "2026-12-31T23:57:10-04:00", "origen": "automatico", "compra": "10.85", "venta": "12.16", "oficial": "11.86"}
 {"banco_id": "bmsc", "banco": "Banco Mercantil Santa Cruz", "consultado": "2027-01-01T08:29:44-04:00", "origen": "automatico", "compra": "10.89", "venta": "12.20", "oficial": "11.90"}
+{"banco_id": "bmsc", "banco": "Banco Mercantil Santa Cruz", "consultado": "2027-01-01T16:23:35-04:00", "origen": "automatico", "compra": "10.89", "venta": "12.20", "oficial": "11.90"}

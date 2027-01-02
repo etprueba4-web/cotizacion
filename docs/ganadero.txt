@@ -1,4 +1,4 @@
 banco=Banco Ganadero
 compra=10.90
-actualizado=2027-01-01 21:29:32 (hora Bolivia)
+actualizado=2027-01-02 04:23:47 (hora Bolivia)
 origen=automatico
